@@ -2,3 +2,4 @@ Hi! My name is Xin Zhi but you can call me Cindy. I'm a fourth year Bioinformati
 
 Journals
 ----
+[Journal Entry 1: Course Set Up](https://github.com/bcb420-2022/XinZhi_Fang/wiki/Journal-1)
