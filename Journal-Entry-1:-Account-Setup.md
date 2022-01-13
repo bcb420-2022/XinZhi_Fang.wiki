@@ -4,8 +4,11 @@ Add links to my wiki on the Student Wiki page.
 Set up Docker so that the BCB420 container can be used.
 
 Started: January 13, 2022
+
 Completed: January 13, 2022
+
 Estimated time: 1hr
+
 Actual time: 1hr
 
 # Procedure
