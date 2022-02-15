@@ -14,7 +14,9 @@ Actual time: 6hr
 2. I used the AnnotationDbi and org.Hs.dg.db R packages in order to map my gene names to HGNC symbols. 
 3. Low count genes were filtered out based on total CPM across all samples
 4. The data was then split into two separate datasets: samples from time point 1, and samples from time point 2. The authors split the data in a similar way in the paper associated with the dataset. This is because the study aims to explore if there are differentially expressed genes in patients that respond to treatment versus those that do not respond. Since the treatment takes time to take effect in patients, RNAseq was performed at two different time points. In my assignment, I will be performing all analyses twice, once for each time point in order to compare the Responders vs. Non-Responders at both time points.
-5. 
+5. Experimental group matrices were created to be passed into the DGEList object for downstream normalization.
+6. Both datasets were normalized using DGEList and calcNormFactors.
+7. Plots were made for exploratory data analysis for both datasets.
 # Results
 
 # Conclusion
