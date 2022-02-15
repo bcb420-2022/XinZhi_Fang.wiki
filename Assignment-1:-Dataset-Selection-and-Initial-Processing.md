@@ -18,8 +18,9 @@ Actual time: 6hr
 6. Both datasets were normalized using DGEList and calcNormFactors.
 7. Plots were made for exploratory data analysis for both datasets.
 # Results
-
+I was able to clean and normalize the dataset using TMM normalization. However, I was unhappy with having to drop several genes due to poor mapping. The authors of the original study also did the same thing, but didn't provide a great justification for doing so. I would like to try mapping with a different human genome build, but I didn't want to use a different one from the authors as it would make it difficult to compare my DE results with the ones in the paper later on.
 # Conclusion
+Cleaning and normalization of the data are really important preprocessing steps for DE analyses. It was almost impossible to work with the uncleaned data and the majority of the work was wrangling it into a usable format. I hope standardization will become more common and strict in bioinformatics.
 
 # Outlook
 Overall, one of the more challenging parts of this assignment was finding an appropriate dataset. I wanted to find one with interesting experimental conditions, but I wasn't sure initially how many biological replicates would be sufficient. I also started out by looking on the GEO website for datasets, but it was really hard to navigate and the results couldn't be filtered as much as I would like. I realized that using the GEOmetadb package in R was much more efficient because it let me use SQL queries to limit my search to only datasets that would satisfy the assignment requirements.
