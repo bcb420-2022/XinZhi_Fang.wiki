@@ -19,7 +19,7 @@ This dataset offers data on interactions between chemicals and genes/proteins, a
 
  2. When and where was it published? Was it published?
 
-The CTD was first published in 2003 in the journal Environmental Health Perspectives. Since then, there have been 46 other publications related to this database, all of which describe new data added to the database or different types of analyses that can be performed with the database. The database was released publicly in 2004. 
+The CTD was first published in 2003 in the journal Environmental Health Perspectives. Since then, there have been 46 other publications related to this database, all of which describe new data added to the database or different types of analyses that can be performed with the database. The database was released publicly in 2004. The current version of the database was published in 2020, in Nucleic Acids Research.
 
  3. Is this annotation set updated regularly or is it a static source?
 
@@ -43,4 +43,9 @@ Overall, this dataset looks like an extremely useful resource for chemical-gene 
 I was also impressed that the authors manually curated this dataset. Each entry has a description of whether the chemical increases or decreases expression of the gene. It also describes what the gene may have been co-treated with. This must have taken a lot of effort on the part of the authors as it involves looking through potentially thousands of papers and summarizing each one.
 
 # References
-Davis AP, Grondin CJ, Johnson RJ, Sciaky D, Wiegers J, Wiegers TC, Mattingly CJ The Comparative Toxicogenomics Database: update 2021. Nucleic Acids Res. 2020 Oct 17.
+
+1. Mattingly CJ, Colby GT, Forrest JN, Boyer JL. The Comparative Toxicogenomics Database (CTD). Environ Health Perspect. 2003 May;111(6):793-5.
+
+2. Davis AP, Grondin CJ, Johnson RJ, Sciaky D, Wiegers J, Wiegers TC, Mattingly CJ The Comparative Toxicogenomics Database: update 2021. Nucleic Acids Res. 2020 Oct 17.
+
+
