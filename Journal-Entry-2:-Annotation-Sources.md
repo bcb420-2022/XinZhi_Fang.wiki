@@ -36,9 +36,11 @@ The data is formatted as searchable tables on the website. It is also available 
  6. What identifiers are associated with these annotations?
 
 These annotations are each associated with HGNC GeneSymbols as well as NCBI GeneIDs.
-# Conclusion
+# Conclusion and Outlook
 
-# Outlook
+Overall, this dataset looks like an extremely useful resource for chemical-gene interactions. I think it's helpful that the dataset is available for download in a variety of different file types. This makes it much easier for researchers to query multiple genes/chemicals at once, rather than having to rely on the browser.
+
+I was also impressed that the authors manually curated this dataset. Each entry has a description of whether the chemical increases or decreases expression of the gene. It also describes what the gene may have been co-treated with. This must have taken a lot of effort on the part of the authors as it involves looking through potentially thousands of papers and summarizing each one.
 
 # References
 
