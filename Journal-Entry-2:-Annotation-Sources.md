@@ -27,7 +27,7 @@ This annotation set is still being updated as more interactions between chemical
 
  4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
 
-The data can be found on the [CTD website)](https://ctdbase.org/).
+The data can be found on the [CTD website](https://ctdbase.org/).
 
  5. How is the data formatted and released? Does it exist in some sort of standard file format?
 
