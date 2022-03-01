@@ -15,11 +15,16 @@ Searched online for various annotation resources for genomics data, and selected
 # Results
  1. What sort of data is it? What sort of information does it offer us?
 
+This dataset offers data on interactions between chemicals and genes/proteins, as well as relationships between different chemicals and diseases. This dataset can be used to look up genes from bulk RNA-seq and identify what chemicals the gene may have interactions with. For example, if we have expression data from a patient at two time points, before and after being treated with a medication that contains a certain chemical, we can use CTD to see if the difference in gene expression between the two points is likely due to that chemical or not.
+
  2. When and where was it published? Was it published?
 
-The CTD was first published in 2003 in the journal Environmental Health Perspectives. Since then, there have been 46 other publications related to this database, all of which describe new data added to the database or different types of analyses that can be performed with the database. 
+The CTD was first published in 2003 in the journal Environmental Health Perspectives. Since then, there have been 46 other publications related to this database, all of which describe new data added to the database or different types of analyses that can be performed with the database. The database was released publicly in 2004. 
 
  3. Is this annotation set updated regularly or is it a static source?
+
+This annotation set is still being updated, but this is mainly for curating data for interactions between chemicals and phenotypes, rather than chemicals and genes, which is of more interest for our purposes. 
+
  4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
  5. How is the data formatted and released? Does it exist in some sort of standard file format?
  6. What identifiers are associated with these annotations?
