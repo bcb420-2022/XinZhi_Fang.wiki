@@ -23,9 +23,12 @@ The CTD was first published in 2003 in the journal Environmental Health Perspect
 
  3. Is this annotation set updated regularly or is it a static source?
 
-This annotation set is still being updated, but this is mainly for curating data for interactions between chemicals and phenotypes, rather than chemicals and genes, which is of more interest for our purposes. 
+This annotation set is still being updated as more interactions between chemicals and genes are published. As well, the authors are also working on curating a dataset for chemical-phenotype interactions.
 
  4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+
+The data can be found on the [CTD website)](https://ctdbase.org/).
+
  5. How is the data formatted and released? Does it exist in some sort of standard file format?
  6. What identifiers are associated with these annotations?
 # Conclusion
