@@ -1,12 +1,12 @@
 # Objective
 
-Started: 
+Started: March 1 2022
 
-Completed:
+Completed: March 1 2022
 
-Estimated time: 
+Estimated time: 1hr
 
-Actual time: 
+Actual time: 1hr
 
 # Procedure
 
