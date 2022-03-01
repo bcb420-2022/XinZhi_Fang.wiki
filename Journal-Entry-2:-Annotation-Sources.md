@@ -43,4 +43,4 @@ Overall, this dataset looks like an extremely useful resource for chemical-gene 
 I was also impressed that the authors manually curated this dataset. Each entry has a description of whether the chemical increases or decreases expression of the gene. It also describes what the gene may have been co-treated with. This must have taken a lot of effort on the part of the authors as it involves looking through potentially thousands of papers and summarizing each one.
 
 # References
-
+Davis AP, Grondin CJ, Johnson RJ, Sciaky D, Wiegers J, Wiegers TC, Mattingly CJ The Comparative Toxicogenomics Database: update 2021. Nucleic Acids Res. 2020 Oct 17.
