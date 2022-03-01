@@ -10,7 +10,7 @@ Actual time: 1hr
 
 # Procedure
 
-Searched online for various annotation resources for genomics data, and selected the [Comparative Toxicogenomics Database](https://ctdbase.org/) (CTD).
+Searched online for various annotation resources for genomics data, and selected the [Comparative Toxicogenomics Database (CTD)](https://ctdbase.org/).
 
 # Results
 
