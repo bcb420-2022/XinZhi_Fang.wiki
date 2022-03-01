@@ -30,7 +30,12 @@ This annotation set is still being updated as more interactions between chemical
 The data can be found on the [CTD website)](https://ctdbase.org/).
 
  5. How is the data formatted and released? Does it exist in some sort of standard file format?
+
+The data is formatted as searchable tables on the website. It is also available for download as a series of zipped CSV, TSV, or XML files. The downloaded data contains columns for the name of the chemical, an identifier for the chemical, the HGNC GeneSymbol, NCBI GeneID, GeneForms, the scientific organism name, the NCBI OrganismID, the interaction between the chemical and the gene, the InteractionActions, as well as the PubMedIDs of the papers that discuss the interaction.
+ 
  6. What identifiers are associated with these annotations?
+
+These annotations are each associated with HGNC GeneSymbols as well as NCBI GeneIDs.
 # Conclusion
 
 # Outlook
