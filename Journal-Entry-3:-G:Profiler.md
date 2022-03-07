@@ -18,9 +18,9 @@ Reactome: Immune System\
 Wiki pathways: TYROBP causal network in microglia
 
 **2. How many genes are in each of the above genesets returned?**\
-GO Biological Processes, immune system process: 2748
-Reactome, immune system: 2041
-Wiki pathways, TYROBP causal network in microglia: 63
+GO Biological Processes, immune system process: 2748\
+Reactome, immune system: 2041\
+Wiki pathways, TYROBP causal network in microglia: 63\
 
 **3. How many genes from our query are found in the above genesets?**
 
@@ -29,6 +29,11 @@ Reactome: 218\
 Wiki pathways: 27
 
 **4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?**
+
+Limiting the size of the returned settings did change the results. The new top hits are as follows:\
+GO Biological Processes: Antigen processing and presentation\
+Reactome: Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell\
+Wiki pathways: TYROBP causal network in microglia
 
 **5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?**
 
