@@ -12,20 +12,18 @@ Actual time:
 Use the given list of genes and run a G:Profiler query using the Reactome, GO Biological Processes, and Wiki pathways data sources. Answer questions related to the search results.
 
 # Results
-1. What is the top term returned in each data source?\
+**1. What is the top term returned in each data source?**\
 GO Biological Processes: immune system process\
 Reactome: Immune System\
-Wiki pathways: TYROBP causal network in microglia\
-2. How many genes are in each of the above genesets returned? 
-
-GO Biological Processes: 1514
-Reactome: 120
+Wiki pathways: TYROBP causal network in microglia
+**2. How many genes are in each of the above genesets returned?**\
+GO Biological Processes: 1514\
+Reactome: 120\
 Wiki pathways: 50
-
-3. How many genes from our query are found in the above genesets?
-4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
-5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
-6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
+**3. How many genes from our query are found in the above genesets?**
+**4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?**
+**5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?**
+**6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?**
 
 # Conclusion
 
