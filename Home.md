@@ -7,6 +7,8 @@ Hi! My name is Xin Zhi but you can call me Cindy. I'm a fourth year Bioinformati
 
 [Journal Entry 2: Annotation Sources](https://github.com/bcb420-2022/XinZhi_Fang/wiki/Journal-Entry-2:-Annotation-Sources)
 
+[Journal Entry 3: G:Profiler](https://github.com/bcb420-2022/XinZhi_Fang/wiki/Journal-Entry-3:-G:Profiler)
+
 ## Assignments
 [Assignment 1: Dataset Selection and Initial Processing](https://github.com/bcb420-2022/XinZhi_Fang/wiki/Assignment-1:-Dataset-Selection-and-Initial-Processing)
 
