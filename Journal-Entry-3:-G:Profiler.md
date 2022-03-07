@@ -14,9 +14,9 @@ Use the given list of genes and run a G:Profiler query using the Reactome, GO Bi
 # Results
 1. What is the top term returned in each data source?
 
-GO Biological Processes: immune system process
-Reactome: Immune System
-Wiki pathways: TYROBP causal network in microglia
+GO Biological Processes: immune system process\
+Reactome: Immune System\
+Wiki pathways: TYROBP causal network in microglia\
 
 2. How many genes are in each of the above genesets returned? 
 
