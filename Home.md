@@ -6,3 +6,6 @@ Journals
 
 
 [Assignment 1: Dataset Selection and Initial Processing](https://github.com/bcb420-2022/XinZhi_Fang/wiki/Assignment-1:-Dataset-Selection-and-Initial-Processing)
+
+
+[Journal Entry 2: Annotation Sources](https://github.com/bcb420-2022/XinZhi_Fang/wiki/Journal-Entry-2:-Annotation-Sources)
