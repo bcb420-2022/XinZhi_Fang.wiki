@@ -23,6 +23,7 @@ Reactome: 120\
 Wiki pathways: 50
 
 **3. How many genes from our query are found in the above genesets?**
+
 GO Biological Processes: 424\
 Reactome: 331\
 Wiki pathways: 286
