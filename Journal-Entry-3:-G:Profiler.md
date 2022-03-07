@@ -18,15 +18,15 @@ Reactome: Immune System\
 Wiki pathways: TYROBP causal network in microglia
 
 **2. How many genes are in each of the above genesets returned?**\
-GO Biological Processes: 1514\
-Reactome: 120\
-Wiki pathways: 50
+GO Biological Processes, immune system process: 2748
+Reactome, immune system: 2041
+Wiki pathways, TYROBP causal network in microglia: 63
 
 **3. How many genes from our query are found in the above genesets?**
 
-GO Biological Processes: 424\
-Reactome: 331\
-Wiki pathways: 286
+GO Biological Processes: 287\
+Reactome: 218\
+Wiki pathways: 27
 
 **4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?**
 
