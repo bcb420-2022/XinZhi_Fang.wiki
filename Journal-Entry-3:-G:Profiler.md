@@ -6,7 +6,7 @@ Completed: March 7, 2022
 
 Estimated time: 1hr
 
-Actual time: 
+Actual time: 1.5hr
 
 # Procedure
 Use the given list of genes and run a G:Profiler query using the Reactome, GO Biological Processes, and Wiki pathways data sources. Answer questions related to the search results.
