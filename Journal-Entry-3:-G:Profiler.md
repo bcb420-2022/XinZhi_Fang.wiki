@@ -37,6 +37,9 @@ Wiki pathways: TYROBP causal network in microglia
 
 **5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?**
 
+Based on work done by ___, the four ovarian cancer subtypes (determined by expression) are clear cell, endometriod, mucinous, and serous. Since there are many interleukin cytokine genes in the list, it is unlikely for the list to represent serous ovarian cancers(https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3940260/). Thus, the remaining possibilities are clear cell, endometriod, and mucinous. One gene in the list is IDO1, 
+which is an indoleamine 2, 3-dioxygenase. IDO is expressed in several of the ovarian cancer subtypes, but based on a study of 122 ovarian cancers, IDO had the highest frequency of expression in endometriod adenocarcinomas (https://www.spandidos-publications.com/or/17/6/1333). This suggests that this list likely represents the endometriod ovarian cancer subtype.
+
 **6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?**
 
 GO Biological Processes: response to stimulus, response to stress, cellular response to stimulus, positive regulation of biological process\
