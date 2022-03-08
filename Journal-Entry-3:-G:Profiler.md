@@ -20,7 +20,7 @@ Wiki pathways: TYROBP causal network in microglia
 **2. How many genes are in each of the above genesets returned?**\
 GO Biological Processes, immune system process: 2748\
 Reactome, immune system: 2041\
-Wiki pathways, TYROBP causal network in microglia: 63\
+Wiki pathways, TYROBP causal network in microglia: 63
 
 **3. How many genes from our query are found in the above genesets?**
 
