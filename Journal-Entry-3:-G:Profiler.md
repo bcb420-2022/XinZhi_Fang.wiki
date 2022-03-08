@@ -47,7 +47,11 @@ Reactome: none\
 Wiki pathways: none
 # Conclusion
 
+The given list of genes likely represents the endometriod ovarian cancer subtype. This is due to the large amount of immune-related pathways that were found using g:Profiler. 
+
 # Outlook
+
+g: Profiler is a useful tool for identifying what biological processes may be occurring in a sample.
 
 # References
 
