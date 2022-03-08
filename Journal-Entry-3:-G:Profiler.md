@@ -37,8 +37,8 @@ Wiki pathways: TYROBP causal network in microglia
 
 **5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?**
 
-Based on work done by ___, the four ovarian cancer subtypes (determined by expression) are clear cell, endometriod, mucinous, and serous. Since there are many interleukin cytokine genes in the list, it is unlikely for the list to represent serous ovarian cancers(https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3940260/). Thus, the remaining possibilities are clear cell, endometriod, and mucinous. One gene in the list is IDO1, 
-which is an indoleamine 2, 3-dioxygenase. IDO is expressed in several of the ovarian cancer subtypes, but based on a study of 122 ovarian cancers, IDO had the highest frequency of expression in endometriod adenocarcinomas (https://www.spandidos-publications.com/or/17/6/1333). This suggests that this list likely represents the endometriod ovarian cancer subtype.
+The four ovarian cancer subtypes (determined by expression) are clear cell, endometriod, mucinous, and serous (Schwartz et al., 2002). Since there are many interleukin cytokine genes in the list, it is unlikely for the list to represent serous ovarian cancers (Charbonneau et al., 2013). Thus, the remaining possibilities are clear cell, endometriod, and mucinous. One gene in the list is IDO1, 
+which is an indoleamine 2, 3-dioxygenase. IDO is expressed in several of the ovarian cancer subtypes, but based on a study of 122 ovarian cancers, IDO had the highest frequency of expression in endometriod adenocarcinomas (Takao et al., 2007). This suggests that this list likely represents the endometriod ovarian cancer subtype.
 
 **6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?**
 
@@ -48,3 +48,13 @@ Wiki pathways: none
 # Conclusion
 
 # Outlook
+
+# References
+
+Donald R. Schwartz, Sharon L. R. Kardia, Kerby A. Shedden, Rork Kuick, George Michailidis, Jeremy M. G. Taylor, David E. Misek, Rong Wu, Yali Zhai, Danielle M. Darrah, Heather Reed, Lora H. Ellenson, Thomas J. Giordano, Eric R. Fearon, Samir M. Hanash, Kathleen R. Cho; Gene Expression in Ovarian Cancer Reflects Both Morphology and Biological Behavior, Distinguishing Clear Cell from Other Poor-Prognosis Ovarian Carcinomas1. Cancer Res 15 August 2002; 62 (16): 4722–4729.
+
+Charbonneau, B., Goode, E. L., Kalli, K. R., Knutson, K. L., & Derycke, M. S. (2013). The immune system in the pathogenesis of ovarian cancer. Critical reviews in immunology, 33(2), 137–164. https://doi.org/10.1615/critrevimmunol.2013006813
+
+Takao, M., Okamoto, A., Nikaido, T., Urashima, M., Takakura, S., & Saito, M. et al. (2007). Increased synthesis of indoleamine-2,3-dioxygenase protein is positively associated with impaired survival in patients with serous-type, but not with other types of, ovarian cancer. Oncology Reports. doi: 10.3892/or.17.6.1333
+
+Uku Raudvere, Liis Kolberg, Ivan Kuzmin, Tambet Arak, Priit Adler, Hedi Peterson, Jaak Vilo: g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update) Nucleic Acids Research 2019; doi:10.1093/nar/gkz369
