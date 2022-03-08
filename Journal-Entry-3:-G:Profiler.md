@@ -39,6 +39,9 @@ Wiki pathways: TYROBP causal network in microglia
 
 **6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?**
 
+GO Biological Processes: response to stimulus, response to stress, cellular response to stimulus, positive regulation of biological process\
+Reactome: none\
+Wiki pathways: none
 # Conclusion
 
 # Outlook
