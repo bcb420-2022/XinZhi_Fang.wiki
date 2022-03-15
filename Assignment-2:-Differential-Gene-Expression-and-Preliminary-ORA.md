@@ -24,5 +24,7 @@ In conclusion, sepsis treatment should not utilize a one-size-fits-all approach,
 # Outlook
 One frustration I had while doing this assignment was the lack of detail in the methods section of the original study. The authors did not mention what type of normalization they used, and I was not able to find it in their supplementary materials. I also could not find a repository for their code, which I think should be standard for any type of bioinformatic analyses. In the end, although I took a slightly different approach from their analysis, I think I would not have been able to reproduce their results due to the lack of information.
 
+One aspect I did appreciate was that the authors used rather stringent thresholds for all of their statistical analyses. Typically, a p-value of 0.05 is standard, but in some cases the authors even used 0.001. I think it would be useful if the authors explained their justifications for each of their p-values, and compared their results to other thresholds.
+
 # References
 1. Barcella, M., Bollen Pinto, B., Braga, D., D’Avila, F., Tagliaferri, F., & Cazalis, M. et al. (2018). Identification of a transcriptome profile associated with improvement of organ function in septic shock patients after early supportive therapy. Critical Care, 22(1). doi: 10.1186/s13054-018-2242-3
