@@ -26,5 +26,7 @@ One frustration I had while doing this assignment was the lack of detail in the 
 
 One aspect I did appreciate was that the authors used rather stringent thresholds for all of their statistical analyses. Typically, a p-value of 0.05 is standard, but in some cases the authors even used 0.001. I think it would be useful if the authors explained their justifications for each of their p-values, and compared their results to other thresholds.
 
+In the future, I would like to try specifying a different model for my analysis to see if I can come closer to reproducing the original results. I would also like to compare the new model to my current model and see if different pathways can be found. I think this would be an interesting exercise in reproducibility as well as experiment design.
+
 # References
 1. Barcella, M., Bollen Pinto, B., Braga, D., D’Avila, F., Tagliaferri, F., & Cazalis, M. et al. (2018). Identification of a transcriptome profile associated with improvement of organ function in septic shock patients after early supportive therapy. Critical Care, 22(1). doi: 10.1186/s13054-018-2242-3
