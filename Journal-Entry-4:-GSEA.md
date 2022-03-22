@@ -16,6 +16,8 @@ Actual time: 1.5hr
 # Results
 1. Explain the reasons for using each of the above parameters. \
 2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions: \
+
+
 **Mesenchymal:**
 * pathway: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION 
 * p-value: 0.0108
