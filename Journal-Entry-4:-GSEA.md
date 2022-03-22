@@ -53,6 +53,8 @@ When completing this assignment, I also tried running GSEA on only the mesenchym
 
 I also chose to use the fgsea R package rather than using the original GSEA method suggested in class. This is because I found it much easier to use an R package rather than a java program even if I could call it from R. As well, the fgsea package is optimized to run much faster than other GSEA packages so it is possible to use more permutations and get more accurate results.
 
+I noticed that the number of permutations used can alter the results from GSEA. I initially only did 100 permutations, and the p-value I got for the top pathway for the immunoreactive subtype was 0.1, which in most circumstances would not qualify as statistically significant. However, after increasing the number of permutations to 1000, I was able to get a p-value of 0.00439. Since more permutations are supposed to yield more accurate results, I am more confident in the p-value from the run with 1000 permutations. However, this does make me wonder if the p-values will just decrease monotonically as the number of permutations increase, as this could lead to p-hacking.
+
 # References
 1. G. Korotkevich, V. Sukhov, A. Sergushichev. Fast gene set enrichment
   analysis. bioRxiv (2019), doi:10.1101/060012
