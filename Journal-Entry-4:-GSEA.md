@@ -18,7 +18,8 @@ Actual time: 1.5hr
 
 The rank file provides a list of genes associated with the mesenchymal and immunoreactive subtypes of ovarian cancer, as well as a statistic that ranks them based on differential expression. The pathways parameter is used to provide a list of gene sets that represent different pathways that may be up- or down-regulated in the gene list. For this assignment, we used the GO:BP pathways because we are interested in which biological processes are different between the two subtypes. The minimum and maximum geneset sizes are to ensure stability, as the normalized enrichment score (NES) can be unstable for genesets that are either too large or too small (Subramanian et al., 2005).
 
-**2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions: **
+
+**2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:**
 
 
 **Mesenchymal:**
