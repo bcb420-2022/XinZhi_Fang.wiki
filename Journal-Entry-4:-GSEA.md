@@ -56,5 +56,13 @@ I also chose to use the fgsea R package rather than using the original GSEA meth
 I noticed that the number of permutations used can alter the results from GSEA. I initially only did 100 permutations, and the p-value I got for the top pathway for the immunoreactive subtype was 0.1, which in most circumstances would not qualify as statistically significant. However, after increasing the number of permutations to 1000, I was able to get a p-value of 0.00439. Since more permutations are supposed to yield more accurate results, I am more confident in the p-value from the run with 1000 permutations. However, this does make me wonder if the p-values will just decrease monotonically as the number of permutations increase, as this could lead to p-hacking.
 
 # References
-1. G. Korotkevich, V. Sukhov, A. Sergushichev. Fast gene set enrichment
+1. Subramanian, A., Tamayo, P., Mootha, V., Mukherjee, S., Ebert, B., & Gillette, M. et al. (2005). Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles. Proceedings Of The National Academy Of Sciences, 102(43), 15545-15550. doi: 10.1073/pnas.0506580102
+
+2. Mootha, V., Lindgren, C., Eriksson, KF. et al. PGC-1α-responsive genes involved in oxidative phosphorylation are coordinately downregulated in human diabetes. Nat Genet 34, 267–273 (2003). https://doi.org/10.1038/ng1180
+
+3. G. Korotkevich, V. Sukhov, A. Sergushichev. Fast gene set enrichment
   analysis. bioRxiv (2019), doi:10.1101/060012
+
+4. Kalluri R, Neilson EG. Epithelial-mesenchymal transition and its implications for fibrosis. J Clin Invest. 2003 Dec;112(12):1776-84. doi: 10.1172/JCI20530. PMID: 14679171; PMCID: PMC297008.
+
+5. Vestal DJ. The guanylate-binding proteins (GBPs): proinflammatory cytokine-induced members of the dynamin superfamily with unique GTPase activity. J Interferon Cytokine Res. 2005 Aug;25(8):435-43. doi: 10.1089/jir.2005.25.435. PMID: 16108726.
