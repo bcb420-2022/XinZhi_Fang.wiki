@@ -42,9 +42,16 @@ The rank file provides a list of genes associated with the mesenchymal and immun
 * Top gene: GBP4
 
 # Conclusion
+the results from our GSEA match what we would expect from the two subtypes of ovarian cancer. The epithelial mesenchymal transition pathway is upregulated in the mesenchymal subtype, where as the interferon alpha response pathway is upregulated in the immunoreactive pathway. Interferon alpha is involved when infection is present in the body, so it makes sense that this is the top pathway in the immunoreactive subtype.
 
+In the mesenchymal subtype, the top gene is FBN1, or the Fibrillin 1 gene. This gene is responsible for making a protein that is transported out of the extracellular matrix. This matches the epithelial-mesenchymal transition (EMT) pathway because EMT is characterized by an increased production of components in the extracellular matrix (Kalluri and Neilson, 2003).
+
+In the immunoreactive subtype, the top gene is GBP4, or Guanylate Binding Protein 4. This gene is induced by interferon and hydrolyzes GTP to GDP and GMP(Vestal, 2005). This matches the interferon alpha response as it is likely that GBP4 was activated by interferon alpha.
 
 # Outlook
+When completing this assignment, I also tried running GSEA on only the mesenchymal genes, and only the immunoreactive genes. This gave me very different results compared to when I used the entire list. This shows how important it is to use the correct background when doing GSEA, as it is possible to get incorrect results if the wrong background is used.
+
+I also chose to use the fgsea R package rather than using the original GSEA method suggested in class. This is because I found it much easier to use an R package rather than a java program even if I could call it from R. As well, the fgsea package is optimized to run much faster than other GSEA packages so it is possible to use more permutations and get more accurate results.
 
 # References
 1. G. Korotkevich, V. Sukhov, A. Sergushichev. Fast gene set enrichment
