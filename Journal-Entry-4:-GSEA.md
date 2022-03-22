@@ -15,6 +15,7 @@ Actual time: 1.5hr
 
 # Results
 1. Explain the reasons for using each of the above parameters. \
+
 2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions: \
 
 
@@ -25,21 +26,23 @@ Actual time: 1.5hr
 * NES: 2.61
 * FDR: 0.124
 * Number of genes in leading edge: 82
-* Top gene: FBN1 \
+* Top gene: FBN1 
 
 
 **Immuno:**
-* pathway:HALLMARK_INTERFERON_ALPHA_RESPONSE
+* pathway: HALLMARK_INTERFERON_ALPHA_RESPONSE
 * p-value: 0.1
-* ES:-0.857
-* NES:-2.88
+* ES: -0.857
+* NES: -2.88
 * FDR: 0.199
 * Number of genes in leading edge: 58
 * Top gene: GBP4
 
 # Conclusion
 
+
 # Outlook
 
 # References
-
+1. G. Korotkevich, V. Sukhov, A. Sergushichev. Fast gene set enrichment
+  analysis. bioRxiv (2019), doi:10.1101/060012
